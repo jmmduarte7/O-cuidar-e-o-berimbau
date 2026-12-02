@@ -97,6 +97,13 @@ footer p { margin: 0; }
 .project-media .media-featured img { height: 420px; object-position: center 38%; }
 .project-media .media-video { grid-column: span 1; }
 .project-media .media-video video { height: 300px; object-position: center; background: #22020d; }
+.media-section-title { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; padding: 18px 4px 4px; border-top: 1px solid rgba(255,255,255,.16); }
+.media-section-title .eyebrow { flex-basis: 100%; margin-bottom: 0; }
+.media-section-title h3 { font-size: clamp(20px, 2.4vw, 28px); }
+.media-section-title span { color: rgba(255,255,255,.68); font-size: 13px; }
+.project-media .media-video-featured { grid-column: span 2; }
+.project-media .media-video-featured video { height: 420px; }
+.project-media .media-video-featured figcaption { color: #ffd1e1; background: linear-gradient(90deg, rgba(248,11,101,.2), rgba(83,37,129,.2)); }
 .authors-card { margin-top: 32px; overflow: hidden; border: 1px solid rgba(255,255,255,.28); border-radius: 14px; color: #fff; background: radial-gradient(ellipse at 8% 0%, rgba(248,11,101,.38), transparent 38%), radial-gradient(ellipse at 100% 100%, rgba(97,130,175,.34), transparent 42%), linear-gradient(120deg, #351447 0%, #59235f 48%, #30366f 100%); box-shadow: 0 18px 40px rgba(83,37,129,.22); }
 .authors-heading { display: flex; align-items: center; gap: 12px; padding: 18px 24px 12px; }
 .authors-heading span { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: var(--primary); background: #fff; font-size: 14px; letter-spacing: 2px; }
@@ -114,6 +121,7 @@ footer p { margin: 0; }
   .project-media figure img { height: 220px; }
   .project-media .media-video { grid-column: 1 / -1; }
   .project-media .media-video video { height: 320px; }
+  .project-media .media-video-featured video { height: 360px; }
   .authors-card ul { grid-template-columns: 1fr; padding-left: 44px; }
 }
 @media (max-width: 480px) {
@@ -128,6 +136,9 @@ footer p { margin: 0; }
   .project-media .media-featured img { height: 270px; }
   .project-media .media-video { grid-column: 1 / -1; }
   .project-media .media-video video { height: 230px; }
+  .project-media .media-video-featured video { height: 270px; }
+  .media-section-title { gap: 6px 10px; padding-top: 14px; }
+  .media-section-title span { font-size: 12px; }
   .project-media figcaption { min-height: 44px; padding: 8px 10px; font-size: 11px; }
   .authors-card { margin-top: 20px; }
   .authors-heading { padding: 16px 16px 10px; }
